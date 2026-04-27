@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TempoAgr.MainPage"
+             Title="Tempo Agora">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,20"
+            Spacing="25">
+
+            <Label Text="🌤 Tempo Agora"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="txt_cidade"
+                   Placeholder="Digite o nome da cidade"
+                   FontSize="18" />
+
+            <Button Text="Buscar"
+                    Clicked="btnBuscar_Clicked"
+                    FontSize="18"
+                    BackgroundColor="DodgerBlue"
+                    TextColor="White"
+                    CornerRadius="10" />
+
+            <Frame Padding="15"
+                   CornerRadius="12"
+                   BorderColor="Gray">
+
+                <Label x:Name="lbl_res"
+                       Text="Resultado aparecerá aqui..."
+                       FontSize="16"
+                       LineBreakMode="WordWrap" />
+
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
